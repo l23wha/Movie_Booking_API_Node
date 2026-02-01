@@ -7,6 +7,8 @@ const env=require('dotenv')
 
 const app=express();
 
+
+
 app.use(bodyParser.urlencoded({extended:true}))
 app.use(bodyParser.json())
 
@@ -15,7 +17,8 @@ MovieRoutes(app)
 app.get("/",(req,res)=>{
     
      return res.json({
-          success:true
+          success:true,
+          message:"Fetched home",
      })
 })
 
